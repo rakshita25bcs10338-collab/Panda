@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Panda — a tiny desktop panda for your daily tasks</title>
-  <meta name="description" content="A cute floating panda that lives on your Mac screen, keeps your daily tasks, and naps when you're done." />
+  <meta name="description" content="A cute floating panda that lives on your Mac screen, keeps your daily tasks, reminds you to drink water, and naps when you're done." />
   <style>
     :root {
       --cream: #fbf5e9;
@@ -54,7 +54,7 @@
     .meta { margin-top: 14px; font-size: 13px; font-weight: 600; color: var(--ink-soft); }
 
     /* features */
-    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; padding-bottom: 56px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; padding-bottom: 56px; }
     .card {
       background: rgba(255, 255, 255, 0.6);
       border: 1px solid rgba(255, 255, 255, 0.8);
@@ -76,16 +76,6 @@
     .note h2 { margin: 0 0 10px; font-size: 20px; }
     .note ol { margin: 0; padding-left: 22px; color: var(--ink-soft); font-weight: 600; line-height: 1.8; }
     .note b { color: var(--ink); }
-    .note code {
-      display: inline-block;
-      margin-top: 4px;
-      background: #fff;
-      color: var(--ink);
-      padding: 3px 10px;
-      border-radius: 8px;
-      font-size: 14px;
-      word-break: break-all;
-    }
 
     footer { text-align: center; padding: 0 0 48px; font-size: 14px; font-weight: 600; color: var(--ink-soft); line-height: 1.7; }
     footer a { color: var(--ink); }
@@ -149,7 +139,7 @@
       </div>
 
       <h1>Finish your tasks.<br />Let the panda nap.</h1>
-      <p class="sub">A tiny panda that lives on your screen with your daily to-do list. Skip your tasks and it wakes up to nudge you.</p>
+      <p class="sub">A tiny panda that lives on your screen with your daily to-do list. Skip your tasks and it wakes up to nudge you. Forget to drink water and it brings you a boba cup. 🧋</p>
 
       <a class="btn" href="https://github.com/rakshita25bcs10338-collab/Panda/releases/latest/download/Panda.zip">Download for Mac</a>
       <div class="meta">Free · Apple Silicon (M1 and newer) · 94 MB</div>
@@ -171,14 +161,18 @@
         <h3>Moods that match</h3>
         <p>Asleep when you're on track, awake and chasing your cursor when tasks slip, party hat when you finish.</p>
       </div>
+      <div class="card">
+        <div class="emoji">💧</div>
+        <h3>Water reminders</h3>
+        <p>Pick how often and which hours. A boba panda floats to your cursor with a drink, and counts your glasses.</p>
+      </div>
     </section>
 
     <section class="note">
       <h2>Opening it the first time</h2>
       <ol>
         <li>Unzip <b>Panda.zip</b> and drag <b>Panda</b> into your <b>Applications</b> folder.</li>
-        <li>macOS blocks apps that aren't from the App Store. Open the <b>Terminal</b> app (Cmd+Space, type Terminal), paste this, and press Enter:<br /><code>xattr -cr /Applications/Panda.app</code></li>
-        <li>Open <b>Panda</b> from Applications. If it's still blocked, go to <b>System Settings → Privacy &amp; Security</b>, scroll down, and click <b>Open Anyway</b>.</li>
+        <li><b>Right-click</b> Panda and choose <b>Open</b>, then click <b>Open</b> again. macOS asks because the app isn't from the App Store.</li>
         <li>Click the panda to add your tasks. To quit, click ⚙ then <b>Quit Panda</b>.</li>
       </ol>
     </section>
